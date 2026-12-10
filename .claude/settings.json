@@ -1,0 +1,30 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-config": {
+      "source": {
+        "source": "github",
+        "repo": "bocimayer/claude-config"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "hyperframes@claude-config": true,
+    "modern-web-guidance@claude-config": true,
+    "tokenwise@claude-config": true,
+    "claude-mem@claude-config": true,
+    "agent-skills@claude-config": true,
+    "last30days@claude-config": true,
+    "caveman@claude-config": true,
+    "ecc@claude-config": true,
+    "context-mode@claude-config": true,
+    "impeccable@claude-config": true,
+    "gabor-tools@claude-config": true,
+    "claude-security@claude-plugins-official": true
+  }
+}
