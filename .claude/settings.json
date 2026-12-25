@@ -28,6 +28,7 @@
     "claude-security@claude-plugins-official": true,
     "egm@claude-config": true,
     "agent-reach@claude-config": true,
-    "claude-code-setup@claude-plugins-official": true
+    "claude-code-setup@claude-plugins-official": true,
+    "claude-bughunter@claude-config": true
   }
 }
