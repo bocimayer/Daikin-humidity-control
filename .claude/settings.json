@@ -25,6 +25,9 @@
     "context-mode@claude-config": true,
     "impeccable@claude-config": true,
     "gabor-tools@claude-config": true,
-    "claude-security@claude-plugins-official": true
+    "claude-security@claude-plugins-official": true,
+    "egm@claude-config": true,
+    "agent-reach@claude-config": true,
+    "claude-code-setup@claude-plugins-official": true
   }
 }
